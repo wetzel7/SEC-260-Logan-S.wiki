@@ -1,6 +1,4 @@
-## TASK 1
-
-### Installing a Simple Rocky OS Web Server 
+## Installing a Simple Rocky OS Web Server 
 
 ### Basic Steps (Pre Config, Fresh OS):
 
@@ -14,7 +12,7 @@
 
 5. Change system hostname, sudo hostnamectl set-hostname NewHostNameIdentifier
 
-5. type "exit" to close login session and log back in to see new changes
+5. Type "exit" to close login session and log back in to see new changes
 
 ***
 
@@ -38,7 +36,7 @@
 
 1. Curl the web server, curl -s http://Your_IP_Here | grep -i "powered by rocky linux"
 
-2. run Sudo dnf install -y dnf-plugins-core && sudo dnf install -y epel-release && sudo dnf config-manager --set-enabled crb && sudo dnf update -y && dnf install -y lynx
+2. Run Sudo dnf install -y dnf-plugins-core && sudo dnf install -y epel-release && sudo dnf config-manager --set-enabled crb && sudo dnf update -y && dnf install -y lynx
 
-3. launch lynx web browser using your ipv4 address, lynx http://Your_IP_Here
+3. Launch lynx web browser using your ipv4 address, lynx http://Your_IP_Here
 

@@ -2,6 +2,8 @@
 
 Installing a Simple Rocky OS Web Server 
 
-Steps:
+Basic Steps (Pre Config, Fresh OS):
 
-1.
+1. Snapshot
+
+2. Create local user account using 

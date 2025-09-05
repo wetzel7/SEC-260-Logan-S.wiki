@@ -1,4 +1,14 @@
 3 Way TCP handshake - Syn Syn-Ack Ack 
+<div style="display: block; overflow-x: auto; padding: 0.5em; background: rgb(241, 245, 249); color: rgb(68, 68, 68);"><code class="language-ascii" style="white-space: pre;"><span>Client                                              Server
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">--------------------------------------------------</span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);"> "SYN" -&gt;                                         </span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">--------------------------------------------------</span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">                          &lt;- "SYN-ACK"            </span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">--------------------------------------------------</span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);"> "ACK" -&gt;                                         </span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">--------------------------------------------------</span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);"> Transmission of TCP-based DNS request/response   </span><span>|
+</span><span>   |</span><span style="color: rgb(136, 0, 0);">--------------------------------------------------</span><span>|</span></code></div>
 
 Client-server architecture - everything technology is built on, 
 

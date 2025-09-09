@@ -53,6 +53,6 @@ Repeat steps 2 -5 but this time use the POST.html file
 <img width="872" height="449" alt="{E2CA11E0-1B17-4459-848D-CC43E1FDD383}" src="https://github.com/user-attachments/assets/e84d2d06-4063-422b-b9b9-3781ca3e0e6a" />
 
 * What is the big difference from the GET file in the packet that was sent to the server? Explain & Post Screenshots to backup explanation
-
+> * The big difference is the difference in how the two methods handle the information input into them, the GET method sends the data in the URL with a query string, POST encodes the data in a format and sends it via the message body
 
  

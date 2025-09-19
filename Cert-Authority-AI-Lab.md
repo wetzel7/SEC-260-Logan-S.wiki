@@ -92,7 +92,7 @@ Once again using
 
 #### Step 4: Transfer CSR to CA
 
-1. scp /root/websrv.csr Logan@10.0.17.63:/root/, allowing scp to secure copy over ssh to place csr file on ca host
+1. scp /root/websrv.csr Logan@10.0.17.63:/root/, allowing scp to secure copy over ssh to place csr file on ca host (web server command)
 
 #### Step 5: Sign CSR on CA
 
@@ -118,3 +118,26 @@ Once again using
 > * /root/websrv.crt (signed server certificate)
 >
 > * /root/cacert.srl (serial number tracking file).
+
+#### Step 6: Transfer Signed Certificate Back to Web Server
+
+From CA: scp /root/websrv.crt Logan@10.0.17.36:/home/Logan/
+
+On Web Server: sudo mv /home/Logan/websrv.crt /root/
+
+#### Checking Files with Cat
+
+
+*     cacert.pem
+
+<img width="544" height="551" alt="{FBD54EC3-84B8-429B-BB97-CFDE6DE0CF2D}" src="https://github.com/user-attachments/assets/e130da84-3b41-4cf2-90ba-d876e81094fc" />
+
+
+*     websrv.key
+
+<img width="535" height="510" alt="{1E15D61E-E1DC-4016-85D8-16E18D379568}" src="https://github.com/user-attachments/assets/87735e53-aed4-48f9-8693-c26dc3b46372" />
+
+
+*     websrv.crt 
+
+<img width="558" height="449" alt="{69FCC3E2-0220-4E55-9591-D1E5A1E5A4C0}" src="https://github.com/user-attachments/assets/628f51a4-e236-4577-82b0-e3e6e4901fe2" />

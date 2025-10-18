@@ -31,5 +31,20 @@
 ### Download and Install of ModSecurity
 
 1. Installation
-*     yum install mod_security -y
-2. Check and confirm the integration of the module into apache  
+     yum install mod_security -y
+2. Check and confirm the integration of the module into apache
+> Check for the configuration file generated with the default set of rules. The configuration file will be located inside the Apache custom modules folder "/etc/httpd/conf.d/mod_security.conf".
+     
+
+    [root@web conf.d]# pwd
+    /etc/httpd/conf.d
+    [root@web conf.d]# ll mod_security.conf
+    -rw-r--r-- 1 root root 2139 Jun 10 2094 mod_security.conf
+
+    [root@web conf.d]# httpd -M | grep security
+    security2_module (shared)
+> <img width="1284" height="261" alt="image" src="https://github.com/user-attachments/assets/be887b02-8b63-420e-b380-9104d7f2269e" />
+
+3. Restart Apache to verify the mod_security module is loaded on restart in apache logs
+> <img width="1273" height="307" alt="image" src="https://github.com/user-attachments/assets/bf98fa6f-b854-4d54-a9ec-9cbb4bdd4060" />
+     tail -n 15 /etc/httpd/logs/error_log

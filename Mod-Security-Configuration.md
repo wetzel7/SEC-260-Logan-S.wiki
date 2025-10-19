@@ -44,7 +44,39 @@
     [root@web conf.d]# httpd -M | grep security
     security2_module (shared)
 > <img width="1284" height="261" alt="image" src="https://github.com/user-attachments/assets/be887b02-8b63-420e-b380-9104d7f2269e" />
-
+3. Reviewing Configuration and Log Files - 
 3. Restart Apache to verify the mod_security module is loaded on restart in apache logs
 > <img width="1273" height="307" alt="image" src="https://github.com/user-attachments/assets/bf98fa6f-b854-4d54-a9ec-9cbb4bdd4060" />
      tail -n 15 /etc/httpd/logs/error_log
+
+### Reviewing Configuration and Log Files 
+
+The Mod_Security configuration file contains the include path for the rules which we can add for customization and also identify the log file path for further analysis.
+
+Inspect  /etc/httpd/conf.d/mod_security.conf and look for the following and then verify that the activated_rules folder was created:
+     # ModSecurity Core Rules Set configuration
+     IncludeOptional modsecurity.d/*.conf
+     IncludeOptional modsecurity.d/activated_rules/*.conf
+
+### Core Ruleset Configuration
+
+1. dnf -y install mod_security_crs
+2. restart httpd service
+
+### Core Ruleset Modification
+
+A rule in the default set may cause issues in our lab environment so it needs to be disabled/commented out.
+
+1. Navigate to /etc/httpd/modsecurity.d/activated_rules and vi modsecurity_crs_21_protocol_anomalies.conf
+2. find the rule "Check that the host header is not an IP address"
+3. Place a # before the line that starts
+     
+
+     SecRule REQUEST_HEADERS:Host "^[\d.:+$" 
+     
+     "phase:2,rev:'2',:ver...
+
+4. Save file to disable rule
+5. Restart Apache Server
+
+Submisson

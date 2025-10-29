@@ -10,10 +10,13 @@ Using your IIS Server from the previous Lab:
 
 4. Screenshot showing that the control was implemented
 
-#### Source 1:
+#### [Source 1](https://www.hypercomply.com/blog/improve-iis-security):
 
-#### Source 2:
+Enabling SSL/TLS encryption
+1. in IIS generate a CSR using the server certificates tab
 
-#### Source 3:
+#### [Source 2](https://calcomsoftware.com/iis-10-hardening-6-configurations-changes-to-harden-iis-10-web-server/):
 
-#### Source 4:
+#### [Source 3](https://netwrix.com/en/resources/blog/enable-windows-authentication-iis//):
+
+#### [Source 4](https://protocolguard.com/resources/iis-security-hardening-guide/):
